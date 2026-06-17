@@ -89,6 +89,9 @@ body {
   overflow-x: hidden;
   transition: background-color 0.5s ease, color 0.5s ease;
   line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 /* Smooth Scroll */
@@ -161,8 +164,7 @@ h1.section-title,
 .hero-lead, 
 .lead, 
 .section-subtitle, 
-.section-desc,
-.timeline-desc {
+.section-desc {
   text-align: center !important;
   margin-left: auto !important;
   margin-right: auto !important;
@@ -272,22 +274,28 @@ header.sticky-header {
   -webkit-backdrop-filter: blur(15px);
   border-bottom: 1px solid var(--border-color);
   transition: var(--transition-smooth);
+  padding: 15px 0;
 }
 
 header.sticky-header.scrolled {
-  padding: 10px 0;
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
 }
 
 .navbar-brand {
   font-family: var(--font-heading);
   font-weight: 800;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   letter-spacing: -0.03em;
   color: var(--text-primary) !important;
   display: flex;
   align-items: center;
   gap: 8px;
+}
+
+.navbar-brand i,
+.navbar-brand svg {
+  width: 28px !important;
+  height: 28px !important;
 }
 
 .navbar-brand span {
@@ -372,7 +380,8 @@ header.sticky-header.scrolled {
   display: flex;
   align-items: center;
   overflow: hidden;
-  padding-top: 100px;
+  padding-top: 120px;
+  padding-bottom: 100px;
 }
 
 .hero-bg-media {
@@ -473,6 +482,8 @@ header.sticky-header.scrolled {
   flex-direction: column !important;
   align-items: center !important;
   justify-content: center !important;
+  height: 100%;
+  width: 100%;
 }
 
 .glass-card i, .glass-card svg {
@@ -556,6 +567,8 @@ header.sticky-header.scrolled {
   transition: var(--transition-bounce);
   height: 100%;
   box-shadow: 0 10px 30px var(--glass-shadow);
+  display: flex;
+  flex-direction: column;
 }
 
 .premium-card:hover {
@@ -596,6 +609,13 @@ header.sticky-header.scrolled {
 
 .card-body-custom {
   padding: 30px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-body-custom .btn-premium {
+  margin-top: auto;
 }
 
 .card-title-custom {
@@ -619,6 +639,7 @@ header.sticky-header.scrolled {
   gap: 8px 12px;
   border-top: 1px solid var(--border-color);
   padding-top: 15px;
+  margin-top: auto;
 }
 
 .meta-item {
@@ -650,6 +671,7 @@ header.sticky-header.scrolled {
   transition: var(--transition-smooth);
   position: relative;
   overflow: hidden;
+  height: 100%;
 }
 
 .why-train-box:hover {
@@ -681,12 +703,20 @@ header.sticky-header.scrolled {
   padding: 20px 0 60px;
 }
 
+.testimonials-slider .swiper-slide {
+  display: flex !important;
+  height: auto !important;
+}
+
 .testimonial-slide-card {
   background: var(--card-bg);
   border: 1px solid var(--border-color);
   border-radius: 24px;
   padding: 40px;
   position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
 }
 
 .testimonial-rating {
@@ -705,6 +735,7 @@ header.sticky-header.scrolled {
   display: flex;
   align-items: center;
   gap: 15px;
+  margin-top: auto;
 }
 
 .testimonial-avatar {
@@ -844,17 +875,29 @@ footer.premium-footer {
   color: #FFFFFF;
   padding: 80px 0 30px;
   border-top: 1px solid rgba(212, 175, 55, 0.15);
+  margin-top: auto;
 }
 
 .footer-logo {
   font-family: var(--font-heading);
-  font-weight: 900;
-  font-size: 1.8rem;
+  font-weight: 800;
+  font-size: 1.5rem;
   color: #FFFFFF !important;
   margin-bottom: 20px;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.footer-logo:hover {
+  text-decoration: none;
+}
+
+.footer-logo i,
+.footer-logo svg {
+  width: 28px !important;
+  height: 28px !important;
 }
 
 .footer-logo span {
@@ -1216,6 +1259,12 @@ body.light-theme footer.premium-footer .social-icon {
   padding: 50px 40px;
   transition: var(--transition-bounce);
   height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-card .btn-premium {
+  margin-top: auto;
 }
 
 .pricing-card.featured {
@@ -1243,6 +1292,9 @@ body.light-theme footer.premium-footer .social-icon {
   margin-bottom: 15px;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  min-height: 3.5rem;
+  display: flex;
+  align-items: flex-start;
 }
 
 .pricing-price {
@@ -1308,8 +1360,7 @@ body.light-theme footer.premium-footer .social-icon {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  grid-auto-rows: 240px;
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
@@ -1320,14 +1371,8 @@ body.light-theme footer.premium-footer .social-icon {
   cursor: pointer;
   transition: var(--transition-smooth);
   border: 1px solid var(--border-color);
-}
-
-.gallery-item.wide {
-  grid-column: span 2;
-}
-
-.gallery-item.tall {
-  grid-row: span 2;
+  aspect-ratio: 4/3;
+  width: 100%;
 }
 
 .gallery-item img {
@@ -1588,11 +1633,6 @@ html[dir="rtl"] .swiper-button-prev {
   
   .gallery-grid {
     grid-template-columns: 1fr;
-    grid-auto-rows: 200px;
-  }
-  
-  .gallery-item.wide {
-    grid-column: span 1;
   }
   
   .table-custom {
@@ -1604,19 +1644,19 @@ html[dir="rtl"] .swiper-button-prev {
     display: none !important; /* Hide CTA buttons in mobile header, show in hamburger menu */
   }
   
+}
+
+/* Collapsed Navbar dropdown styling for Mobile & Tablet */
+@media (max-width: 991px) {
   .navbar-collapse {
-    background: var(--bg-primary);
-    padding: 20px;
-    border-radius: 12px;
-    border: 1px solid var(--border-color);
-    margin-top: 15px;
+    background: var(--bg-primary) !important;
+    padding: 20px 20px 30px 20px !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--border-color) !important;
+    margin-top: 15px !important;
   }
-  
   .navbar-collapse .header-ctas-mobile {
-    display: flex !important;
-    flex-direction: column;
-    gap: 10px;
-    margin-top: 20px;
+    display: none !important;
   }
 }
 
@@ -1632,6 +1672,21 @@ html[dir="rtl"] .swiper-button-prev {
   
   .gallery-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Responsive Nav Sizing: 992px to 1279px to prevent nav bar wrapping/breaking */
+@media (min-width: 992px) and (max-width: 1279px) {
+  .nav-link {
+    font-size: 0.82rem !important;
+    padding: 8px 6px !important;
+  }
+  .navbar-brand {
+    font-size: 1.2rem !important;
+    gap: 4px !important;
+  }
+  .nav-controls {
+    gap: 8px !important;
   }
 }
 
@@ -1949,5 +2004,152 @@ html[dir="rtl"] .swiper-button-prev {
     padding: 20px !important;
   }
 }
+
+/* --- BACK TO TOP BUTTON --- */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--card-bg);
+  border: 2px solid var(--gold-primary);
+  color: var(--gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px) scale(0.8);
+  transition: var(--transition-bounce), opacity 0.4s ease, visibility 0.4s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  padding: 0;
+  outline: none;
+}
+
+.back-to-top i,
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+  color: var(--gold-primary);
+}
+
+.back-to-top:hover {
+  background: var(--gold-gradient);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: var(--accent-glow);
+  border-color: transparent;
+}
+
+.back-to-top:hover i,
+.back-to-top:hover svg {
+  transform: translateY(-2px);
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+/* RTL Support for Back to Top Button */
+html[dir="rtl"] .back-to-top {
+  right: auto;
+  left: 30px;
+}
+
+/* --- LIGHT & DARK MODE OVERRIDES & CONTRAST FIXES --- */
+
+/* Footer text visibility in light mode */
+body.light-theme footer.premium-footer,
+body.light-theme footer.premium-footer .text-muted,
+body.light-theme footer.premium-footer .footer-desc,
+body.light-theme footer.premium-footer .footer-links-list.text-muted li {
+  color: #E0E0E0 !important;
+}
+
+/* Home 2 Video Hero text & button contrast on dark backgrounds */
+.hero-video-section,
+.hero-video-section .display-3,
+.hero-video-section .lead {
+  color: #FFFFFF !important;
+}
+
+.hero-video-section .btn-premium-secondary {
+  color: #FFFFFF !important;
+}
+
+.hero-video-section .btn-premium-secondary:hover {
+  color: #000000 !important;
+}
+
+/* Override Bootstrap .bg-secondary to match theme light/dark values */
+.bg-secondary {
+  background-color: var(--bg-secondary) !important;
+}
+
+/* Accordion expand/collapse indicator arrow visibility in dark mode */
+body.dark-theme .accordion-button::after {
+  filter: invert(1) !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e") !important;
+}
+
+/* Ensure columns in card rows act as flexbox containers to align heights */
+.row.g-3 > div,
+.row.g-4 > div,
+.row.g-5 > div {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* Table cell spacing override on narrower desktop / tablet viewports to prevent truncation */
+@media (max-width: 1200px) {
+  .table-custom th {
+    padding: 15px 10px !important;
+    font-size: 0.8rem !important;
+  }
+  .table-custom td {
+    padding: 15px 10px !important;
+    font-size: 0.85rem !important;
+  }
+}
+
+/* Tablet viewport centering for 3-card grid layouts (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .why-train-grid,
+  .process-step-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  .why-train-grid > *:nth-child(3),
+  .process-step-grid > *:nth-child(3) {
+    grid-column: span 2 !important;
+    justify-self: center !important;
+    width: calc(50% - 15px) !important;
+  }
+}
+
+/* Align social links to the bottom in coaches/staff premium cards */
+.premium-card .card-body-custom .social-links {
+  margin-top: auto !important;
+}
+
+/* Prevent accidental auto margin centering on list icon wrappers */
+.list-unstyled .why-icon-wrapper {
+  margin: 0 !important;
+}
+
+/* Custom gold hamburger menu icon toggler */
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23D4AF37' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+
 
 

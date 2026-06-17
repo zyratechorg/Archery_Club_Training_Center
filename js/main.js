@@ -312,4 +312,34 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 1500);
     });
   });
+
+  // --- BACK TO TOP BUTTON LOGIC ---
+  const backToTopBtn = document.createElement('button');
+  backToTopBtn.className = 'back-to-top';
+  backToTopBtn.setAttribute('aria-label', 'Back to Top');
+  backToTopBtn.innerHTML = '<i data-lucide="arrow-up"></i>';
+  document.body.appendChild(backToTopBtn);
+
+  // Initialize dynamic Lucide icon
+  if (typeof lucide !== 'undefined') {
+    lucide.createIcons();
+  }
+
+  // Scroll visibility handler
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.classList.add('visible');
+    } else {
+      backToTopBtn.classList.remove('visible');
+    }
+  });
+
+  // Click smooth scroll handler
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
 });
+
