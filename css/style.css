@@ -481,7 +481,7 @@ header.sticky-header.scrolled {
   display: flex !important;
   flex-direction: column !important;
   align-items: center !important;
-  justify-content: center !important;
+  justify-content: flex-start !important;
   height: 100%;
   width: 100%;
 }
@@ -512,6 +512,10 @@ header.sticky-header.scrolled {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
+  min-height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .glass-card-desc {
@@ -1935,7 +1939,6 @@ html[dir="rtl"] .swiper-button-prev {
   .process-step-card,
   .premium-card,
   .pricing-card,
-  .glass-card,
   .testimonials-slider,
   .schedule-table-card,
   .dashboard-panel,
@@ -2096,7 +2099,6 @@ body.light-theme footer.premium-footer .footer-links-list.text-muted li {
 
 /* Accordion expand/collapse indicator arrow visibility in dark mode */
 body.dark-theme .accordion-button::after {
-  filter: invert(1) !important;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e") !important;
 }
 
@@ -2148,6 +2150,47 @@ body.dark-theme .accordion-button::after {
 /* Custom gold hamburger menu icon toggler */
 .navbar-toggler-icon {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23D4AF37' stroke-width='2.5' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* --- LAYOUT ALIGNMENTS FOR PROGRAMS & SCHEDULE PAGES (1024PX AND RESPONSIVE VIEWS) --- */
+
+/* Programs Page Card Alignment */
+.programs-list-section .card-title-custom {
+  min-height: 3.5rem;
+}
+
+.programs-list-section .card-text-custom {
+  min-height: 6.2rem;
+}
+
+.programs-list-section .premium-card ul.text-muted.small li {
+  min-height: 2.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Schedule Page Card Alignment */
+.schedule-events-section .card-title-custom {
+  min-height: 3.5rem;
+}
+
+.schedule-events-section .card-text-custom {
+  min-height: 6.2rem;
+}
+
+.schedule-events-section .premium-card ul.text-muted.small li {
+  min-height: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Schedule Page Table Alignment */
+.schedule-tables-section h2.font-heading {
+  min-height: 5.8rem;
+  display: flex;
+  align-items: flex-start;
 }
 
 
