@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership Plans | Archery Club & Training Center</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Compare our Starter, Performance, and Elite Competition memberships. View range access hours, coaching levels, and equipment rental details.">
+  
+  <!-- CSS Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <a class="navbar-brand" href="index.html">
+          <i data-lucide="target" style="color: var(--gold-primary); width: 28px; height: 28px;"></i>
+          <span>ARCHERY</span> CLUB
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="membership.html">Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonials-faq.html">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          
+          <div class="nav-controls">
+            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i data-lucide="moon"></i>
+            </button>
+            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
+              <i data-lucide="arrow-left-right"></i>
+            </button>
+            <a href="membership.html" class="btn-toggle" title="View Memberships" aria-label="View Memberships">
+              <i data-lucide="credit-card"></i>
+            </a>
+          </div>
+          
+          <!-- Mobile CTAs -->
+          <div class="header-ctas-mobile w-100">
+            <a href="membership.html" class="btn-premium btn-premium-secondary w-100 py-3 mt-2">View Memberships</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MEMBERSHIP PLANS HERO -->
+  <section class="hero-section" style="min-height: 60vh; padding-top: 140px;">
+    <img src="assets/images/equipment_showcase.png" class="hero-bg-media" alt="Membership Options Background">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content text-center">
+      <div class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Academy Access</div>
+      <h1 class="display-3 fw-black text-white text-uppercase" style="letter-spacing: -0.02em;">Membership <span>Tiers</span></h1>
+      <p class="lead text-muted mx-auto" style="max-width: 700px;">Unlock full range access, certified 1-on-1 coaching review programs, electronic target sensors, and championship sponsorships.</p>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP SIGN-UP FORM SECTION -->
+  <section class="section-padding" id="membership-signup-section" style="background-color: var(--bg-primary);">
+    <div class="container" style="max-width: 800px;">
+      <p class="section-subtitle">Registration</p>
+      <h2 class="section-title">Membership Sign-Up</h2>
+      <p class="lead text-muted text-center mx-auto mb-5" style="max-width: 600px;">
+        Complete our 10-field enrollment form to secure your range lane access, schedule coaching assessments, or select training workshops.
+      </p>
+
+      <form class="glass-card p-4 p-md-5" id="membership-signup-form" action="#" method="POST" data-aos="zoom-in">
+        <div class="row g-3">
+          
+          <!-- Field 1: Full Name -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Full Name</label>
+            <input type="text" class="form-control form-control-custom" placeholder="Thomas Jenkins" required>
+          </div>
+
+          <!-- Field 2: Email -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Email Address</label>
+            <input type="email" class="form-control form-control-custom" placeholder="thomas@example.com" required>
+          </div>
+
+          <!-- Field 3: Phone -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Phone Number</label>
+            <input type="tel" class="form-control form-control-custom" placeholder="+1 (555) 000-0000" required>
+          </div>
+
+          <!-- Field 4: Age Group -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Age Group</label>
+            <select class="form-control form-control-custom" required>
+              <option value="">Select age...</option>
+              <option value="junior">Under 18</option>
+              <option value="adult-young">18 - 29</option>
+              <option value="adult-mid">30 - 49</option>
+              <option value="senior">50+</option>
+            </select>
+          </div>
+
+          <!-- Field 5: Program Selector -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Preferred Program</label>
+            <select class="form-control form-control-custom" id="form-program-select" required>
+              <option value="">Select program...</option>
+              <option value="beginner">Beginner Archery Workshop</option>
+              <option value="youth">Youth Development Program</option>
+              <option value="intermediate">Intermediate Skills Training</option>
+              <option value="advanced">Advanced Competition Training</option>
+              <option value="olympic">Olympic Recurve Coaching</option>
+              <option value="compound">Compound Bow Training</option>
+              <option value="traditional">Traditional Archery Classes</option>
+              <option value="one-on-one">One-on-One Coaching</option>
+              <option value="team">Team Training Sessions</option>
+              <option value="corporate">Corporate Team Event</option>
+            </select>
+          </div>
+
+          <!-- Field 6: Membership Tier -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Membership Tier</label>
+            <select class="form-control form-control-custom" id="form-tier-select" required>
+              <option value="">Select tier...</option>
+              <option value="starter">Starter Membership ($49/mo)</option>
+              <option value="performance">Performance Membership ($99/mo)</option>
+              <option value="elite">Elite Competition Membership ($189/mo)</option>
+              <option value="workshop-only">None (Workshop Enrollment Only)</option>
+            </select>
+          </div>
+
+          <!-- Field 7: Experience Level -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Experience Level</label>
+            <select class="form-control form-control-custom" required>
+              <option value="">Select experience...</option>
+              <option value="none">Beginner (No bows handled)</option>
+              <option value="basic">Basic (Familiar with safety)</option>
+              <option value="intermediate">Intermediate (Shoot regularly)</option>
+              <option value="advanced">Advanced Competitor</option>
+            </select>
+          </div>
+
+          <!-- Field 8: Preferred Training Schedule -->
+          <div class="col-md-6">
+            <label class="form-label text-muted small fw-bold">Preferred Training Schedule</label>
+            <select class="form-control form-control-custom" required>
+              <option value="">Select time...</option>
+              <option value="morning">Morning (6:00 AM - 11:00 AM)</option>
+              <option value="afternoon">Afternoon (12:00 PM - 4:00 PM)</option>
+              <option value="evening">Evening (5:00 PM - 9:00 PM)</option>
+              <option value="weekend">Weekends Only</option>
+              <option value="flexible">Flexible / Any Lane Time</option>
+            </select>
+          </div>
+
+          <!-- Field 9: Competition Interest -->
+          <div class="col-12">
+            <label class="form-label text-muted small fw-bold">Are you interested in tournament competitions?</label>
+            <select class="form-control form-control-custom" required>
+              <option value="">Select interest...</option>
+              <option value="yes-leagues">Yes - Local Club League events</option>
+              <option value="yes-nationals">Yes - Travel and National Cup Tournaments</option>
+              <option value="no-practice">No - Recreation practice lane only</option>
+            </select>
+          </div>
+
+          <!-- Field 10: Additional Notes -->
+          <div class="col-12">
+            <label class="form-label text-muted small fw-bold">Additional Notes & Equipment Preferences</label>
+            <textarea class="form-control form-control-custom" rows="3" placeholder="Mention eye dominance, current draw weight limitations, bow brand, or physical health restrictions..."></textarea>
+          </div>
+
+          <div class="col-12">
+            <button type="submit" class="btn-premium btn-premium-primary w-100">Send Signup Inquiry</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP SELECTION -->
+  <section class="section-padding" id="membership-details-section">
+    <div class="container">
+      
+      <!-- Duration Toggle Option -->
+      <div class="pricing-toggle-container">
+        <span class="toggle-switch-label text-muted">Monthly Billing</span>
+        <label class="pricing-toggle">
+          <input type="checkbox" id="billing-toggle">
+          <span class="pricing-slider"></span>
+        </label>
+        <span class="toggle-switch-label text-warning fw-bold">Annual Savings (-20%)</span>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <!-- Starter Plan -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-right">
+          <div class="pricing-card">
+            <h3 class="pricing-name text-muted">Starter</h3>
+            <div class="pricing-price"><span class="currency">$</span><span id="starter-price">49</span><span class="billing-period">/month</span></div>
+            <p class="text-muted small">Ideal for recreational archers looking for consistent practice lanes.</p>
+            <hr class="my-4" style="border-color: var(--border-color);">
+            <ul class="pricing-features">
+              <li><i data-lucide="check-circle-2"></i> 4 Hours range lane access / week</li>
+              <li><i data-lucide="check-circle-2"></i> Standard target targets included</li>
+              <li><i data-lucide="check-circle-2"></i> Quality recurve rental bow package</li>
+              <li><i data-lucide="x-circle" style="color: red;"></i> Private locker storage</li>
+              <li><i data-lucide="x-circle" style="color: red;"></i> Diagnostic video analysis</li>
+            </ul>
+            <a href="#membership-signup-section" class="btn-premium btn-premium-secondary w-100 mt-4 select-tier-btn" data-tier="starter">Select Starter</a>
+          </div>
+        </div>
+
+        <!-- Performance Plan (Highlighted) -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="pricing-card featured">
+            <h3 class="pricing-name text-warning">Performance</h3>
+            <div class="pricing-price"><span class="currency">$</span><span id="performance-price">99</span><span class="billing-period">/month</span></div>
+            <p class="text-muted small">The sweet spot. Perfect for intermediate and league competitors.</p>
+            <hr class="my-4" style="border-color: rgba(212,175,55,0.3);">
+            <ul class="pricing-features">
+              <li><i data-lucide="check-circle-2"></i> Unlimited range access (Indoor/Outdoor)</li>
+              <li><i data-lucide="check-circle-2"></i> Online lane reservation system</li>
+              <li><i data-lucide="check-circle-2"></i> Bi-weekly 1-on-1 coaching review</li>
+              <li><i data-lucide="check-circle-2"></i> Storage locker for personal gear</li>
+              <li><i data-lucide="x-circle" style="color: red;"></i> Custom laser flight diagnostics</li>
+            </ul>
+            <a href="#membership-signup-section" class="btn-premium btn-premium-primary w-100 mt-4 select-tier-btn" data-tier="performance">Select Performance</a>
+          </div>
+        </div>
+
+        <!-- Elite Competition Plan -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-left">
+          <div class="pricing-card">
+            <h3 class="pricing-name text-white">Elite Competition</h3>
+            <div class="pricing-price"><span class="currency">$</span><span id="elite-price">189</span><span class="billing-period">/month</span></div>
+            <p class="text-muted small">Custom engineered for national championship athletes.</p>
+            <hr class="my-4" style="border-color: var(--border-color);">
+            <ul class="pricing-features">
+              <li><i data-lucide="check-circle-2"></i> 24/7 RFID range entry access</li>
+              <li><i data-lucide="check-circle-2"></i> Weekly Olympic private coach hour</li>
+              <li><i data-lucide="check-circle-2"></i> Acoustic & high-speed diagnostics</li>
+              <li><i data-lucide="check-circle-2"></i> Sponsored tournament registration</li>
+              <li><i data-lucide="check-circle-2"></i> Premium pro-shop tuning discounts</li>
+            </ul>
+            <a href="#membership-signup-section" class="btn-premium btn-premium-secondary w-100 mt-4 select-tier-btn" data-tier="elite">Select Elite</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMPARISON MATRIX TABLE -->
+  <section class="section-padding bg-secondary" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <p class="section-subtitle">Side-By-Side Detail</p>
+      <h1 class="section-title">Membership Comparison</h1>
+      
+      <div class="schedule-table-card mt-5" data-aos="fade-up">
+        <table class="table-custom text-center">
+          <thead>
+            <tr>
+              <th class="text-start">Features & Access Details</th>
+              <th>Starter</th>
+              <th>Performance</th>
+              <th>Elite Competition</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="text-start"><strong>Practice Range Access</strong></td>
+              <td>4 Hours / Week</td>
+              <td>Unlimited (during open hours)</td>
+              <td>24/7 RFID Keycard Entry</td>
+            </tr>
+            <tr>
+              <td class="text-start"><strong>Coaching Access Levels</strong></td>
+              <td>Group Classes Only</td>
+              <td>Bi-weekly 1-on-1 Review</td>
+              <td>Weekly Private Olympic Coach</td>
+            </tr>
+            <tr>
+              <td class="text-start"><strong>Equipment Access Details</strong></td>
+              <td>Basic Recurve Rental Included</td>
+              <td>Rental & Pro-Shop Discounts</td>
+              <td>Custom Bow Tuning & Lockers</td>
+            </tr>
+            <tr>
+              <td class="text-start"><strong>High-Speed Diagnostics Suite</strong></td>
+              <td><i data-lucide="x" style="color: red;"></i></td>
+              <td>Basic video loop access</td>
+              <td>Full high-speed camera tracking</td>
+            </tr>
+            <tr>
+              <td class="text-start"><strong>Storage Lockers</strong></td>
+              <td><i data-lucide="x" style="color: red;"></i></td>
+              <td>Included</td>
+              <td>Premium Heated Locker Suite</td>
+            </tr>
+            <tr>
+              <td class="text-start"><strong>Tournament Representation</strong></td>
+              <td>Club leagues only</td>
+              <td>Discounted local entry</td>
+              <td>Fully Sponsored / Free Registration</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLUB PERKS SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <p class="section-subtitle">Club Benefits</p>
+      <h1 class="section-title">Exclusive Perks For Members</h1>
+      
+      <div class="why-train-grid mt-5">
+        <div class="why-train-box" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-icon-wrapper"><i data-lucide="coffee"></i></div>
+          <h3 class="h5 mb-3">Clubhouse Lounge</h3>
+          <p class="text-muted">Relax with teammates in our premium member lounge. Enjoy complimentary organic coffee, tea, and high-speed Wi-Fi.</p>
+        </div>
+        <div class="why-train-box" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon-wrapper"><i data-lucide="percent"></i></div>
+          <h3 class="h5 mb-3">Pro-Shop Discounts</h3>
+          <p class="text-muted">Receive 15% discount on all archery bow systems, custom stabilizing rods, arrow shafts, and target faces at our shop.</p>
+        </div>
+        <div class="why-train-box" data-aos="fade-up" data-aos-delay="300">
+          <div class="why-icon-wrapper"><i data-lucide="calendar"></i></div>
+          <h3 class="h5 mb-3">Member Seminars</h3>
+          <p class="text-muted">Free entry to guest masterclass seminars hosted by visiting international champions and mental focus psychologists.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMBERSHIP SPECIFIC FAQ -->
+  <section class="section-padding bg-secondary" style="background-color: var(--bg-secondary);">
+    <div class="container" style="max-width: 800px;">
+      <p class="section-subtitle">Pricing Questions</p>
+      <h1 class="section-title">Membership FAQ</h1>
+      
+      <div class="accordion mt-5" id="membershipFAQ">
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="mFaqHead1">
+            <button class="accordion-button accordion-button-custom" type="button" data-bs-toggle="collapse" data-bs-target="#mFaqCollapse1" aria-expanded="true" aria-controls="mFaqCollapse1">
+              What is the cancellation policy?
+            </button>
+          </h2>
+          <div id="mFaqCollapse1" class="accordion-collapse collapse show" aria-labelledby="mFaqHead1" data-bs-parent="#membershipFAQ">
+            <div class="accordion-body accordion-body-custom">
+              Our monthly plans have no long-term contracts and can be cancelled or downgraded at any time. Simply notify us via email 5 business days prior to your billing cycle.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="mFaqHead2">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mFaqCollapse2" aria-expanded="false" aria-controls="mFaqCollapse2">
+              Can I freeze my membership?
+            </button>
+          </h2>
+          <div id="mFaqCollapse2" class="accordion-collapse collapse" aria-labelledby="mFaqHead2" data-bs-parent="#membershipFAQ">
+            <div class="accordion-body accordion-body-custom">
+              Yes. Performance and Elite members can freeze their active billing for up to 60 days per calendar year. Starter plans cannot be frozen.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="mFaqHead3">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#mFaqCollapse3" aria-expanded="false" aria-controls="mFaqCollapse3">
+              Is there an initiation fee?
+            </button>
+          </h2>
+          <div id="mFaqCollapse3" class="accordion-collapse collapse" aria-labelledby="mFaqHead3" data-bs-parent="#membershipFAQ">
+            <div class="accordion-body accordion-body-custom">
+              No. We do not charge registration or signup initiation fees. You only pay for your selected subscription plan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section-padding text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(212,175,55,0.05) 0%, rgba(0,0,0,0.95) 100%);">
+    <div class="container position-relative z-3">
+      <h2 class="display-4 fw-black text-white mb-3 text-uppercase">Unlock Your Accuracy Potential</h2>
+      <p class="lead text-muted mx-auto mb-5" style="max-width: 600px;">Join the elite training center today. Select a membership tier or enroll in our next upcoming beginner class workshop.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="contact.html?inquiry=membership" class="btn-premium btn-premium-primary">Join Now</a>
+        <a href="membership.html" class="btn-premium btn-premium-secondary">View Memberships</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-logo" href="index.html">
+            <i data-lucide="target" style="color: var(--gold-primary);"></i>
+            <span>ARCHERY</span> CLUB
+          </a>
+          <p class="footer-desc mt-3">The ultimate luxury sports training grounds. Delivering championship recurve, compound, and Olympic bow instruction metrics since 2012.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg class="lucide lucide-facebook" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg class="lucide lucide-instagram" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg class="lucide lucide-twitter" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Youtube"><svg class="lucide lucide-youtube" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg></a>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="membership.html">Plans</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-links-title">Resources</h4>
+          <ul class="footer-links-list">
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials-faq.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links-list text-muted">
+            <li class="d-flex gap-2"><i data-lucide="map-pin" class="text-warning flex-shrink-0"></i> 100 Olympic Way, Target Valley, CO 80122</li>
+            <li class="d-flex gap-2"><i data-lucide="phone" class="text-warning flex-shrink-0"></i> +1 (800) 555-ARCH</li>
+            <li class="d-flex gap-2"><i data-lucide="mail" class="text-warning flex-shrink-0"></i> elite@archerytraining.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copy mb-0">&copy; 2026 Archery Club & Training Center. All rights reserved.</p>
+        <p class="footer-copy mb-0">Designed to Olympic standards.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  
+  <!-- Form Parameter Pre-fill & Scroll Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const tierSelect = document.getElementById('form-tier-select');
+      const programSelect = document.getElementById('form-program-select');
+      const selectBtns = document.querySelectorAll('.select-tier-btn');
+
+      // Add click listeners to membership card buttons to auto-select tier and scroll smoothly
+      selectBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const selectedTier = btn.getAttribute('data-tier');
+          if (tierSelect && selectedTier) {
+            tierSelect.value = selectedTier;
+          }
+        });
+      });
+
+      // Handle direct page loads via query parameters (?tier=... or ?program=...)
+      const urlParams = new URLSearchParams(window.location.search);
+      const tierParam = urlParams.get('tier');
+      const programParam = urlParams.get('program');
+
+      if (tierSelect && tierParam) {
+        tierSelect.value = tierParam;
+      }
+      if (programSelect && programParam) {
+        programSelect.value = programParam;
+      }
+    });
+  </script>
+</body>
+</html>

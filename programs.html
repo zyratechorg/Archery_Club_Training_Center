@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs & Training | Archery Club & Training Center</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Discover our 10 professional training tracks, including beginner workshops, Olympic coaching, compound bow tuning, youth developments, and corporate events.">
+  
+  <!-- CSS Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="dark-theme">
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <a class="navbar-brand" href="index.html">
+          <i data-lucide="target" style="color: var(--gold-primary); width: 28px; height: 28px;"></i>
+          <span>ARCHERY</span> CLUB
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="membership.html">Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonials-faq.html">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          
+          <div class="nav-controls">
+            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i data-lucide="moon"></i>
+            </button>
+            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
+              <i data-lucide="arrow-left-right"></i>
+            </button>
+            <a href="membership.html" class="btn-toggle" title="View Memberships" aria-label="View Memberships">
+              <i data-lucide="credit-card"></i>
+            </a>
+          </div>
+          
+          <!-- Mobile CTAs -->
+          <div class="header-ctas-mobile w-100">
+            <a href="membership.html" class="btn-premium btn-premium-secondary w-100 py-3 mt-2">View Memberships</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- DYNAMIC HERO -->
+  <section class="hero-section" style="min-height: 60vh; padding-top: 140px;">
+    <!-- Image 1 -->
+    <img src="assets/images/outdoor_range.png" class="hero-bg-media" alt="Academy Programs Background">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content text-center">
+      <div class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Training Curriculums</div>
+      <h1 class="display-3 fw-black text-white text-uppercase" style="letter-spacing: -0.02em;">Programs & <span>Coaching</span></h1>
+      <p class="lead text-muted mx-auto" style="max-width: 700px;">10 specialized development pathways tailored to every experience level, engineered under world-class athletic instruction.</p>
+    </div>
+  </section>
+
+  <!-- DYNAMIC PROGRAMS LIST (Grid Layout with 10 Programs & 12 Premium Images) -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <div class="row g-5">
+        
+        <!-- 1. Beginner Archery Workshops -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="premium-card">
+            <!-- Image 2 -->
+            <div class="card-img-container">
+              <img src="assets/images/beginner_workshop.png" alt="Beginner Workshops">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Level 1</span>
+              <h3 class="card-title-custom mt-2">Beginner Workshops</h3>
+              <p class="card-text-custom">Designed for absolute beginners. Learn range safety rules, eye dominance, and standard stance protocols.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Fast foundational mastery</li>
+                <li><strong>Duration:</strong> 6 weeks (1.5h sessions)</li>
+                <li><strong>Instructor:</strong> Coach Leo Martinez</li>
+              </ul>
+              <a href="contact.html?program=beginner" class="btn-premium btn-premium-primary w-100">Enroll Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Youth Development Program -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="premium-card">
+            <!-- Image 3 -->
+            <div class="card-img-container">
+              <img src="assets/images/youth_development.png" alt="Youth Development">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Ages 10-18</span>
+              <h3 class="card-title-custom mt-2">Youth Development</h3>
+              <p class="card-text-custom">Builds physical stamina, posture strength, and concentration. Perfect for junior league prep.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Academic performance credits</li>
+                <li><strong>Duration:</strong> Ongoing semester base</li>
+                <li><strong>Instructor:</strong> Coach Leo Martinez</li>
+              </ul>
+              <a href="contact.html?program=youth" class="btn-premium btn-premium-secondary w-100">Register Youth</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Intermediate Skills Training -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="premium-card">
+            <!-- Image 4 -->
+            <div class="card-img-container">
+              <img src="assets/images/intermediate_training.png" alt="Intermediate Training">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Level 2</span>
+              <h3 class="card-title-custom mt-2">Intermediate Skills</h3>
+              <p class="card-text-custom">Refines arrow release, shoulder stabilization, anchor consistency, and wind alignment.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Micro-tuning custom gear</li>
+                <li><strong>Duration:</strong> 12 weeks</li>
+                <li><strong>Instructor:</strong> Coach Sarah Lin</li>
+              </ul>
+              <a href="contact.html?program=intermediate" class="btn-premium btn-premium-secondary w-100">Inquire Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Advanced Competition Training -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="premium-card">
+            <!-- Image 5 -->
+            <div class="card-img-container">
+              <img src="assets/images/olympic_training.png" alt="Advanced Competition">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Level 3</span>
+              <h3 class="card-title-custom mt-2">Advanced Competition</h3>
+              <p class="card-text-custom">Simulates high-stress tournament environments. Focuses on heartbeat control and scoring precision.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> State tournament sponsorships</li>
+                <li><strong>Duration:</strong> Continuous</li>
+                <li><strong>Instructor:</strong> Arthur Vance</li>
+              </ul>
+              <a href="contact.html?program=advanced" class="btn-premium btn-premium-secondary w-100">Apply Track</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Olympic Recurve Coaching -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="premium-card">
+            <!-- Image 6 -->
+            <div class="card-img-container">
+              <img src="assets/images/indoor_range.png" alt="Olympic Recurve Coaching">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Olympic Selection</span>
+              <h3 class="card-title-custom mt-2">Olympic Recurve</h3>
+              <p class="card-text-custom">Strict biomechanical tracking, stabilizer optimization, and high-speed release diagnostics.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> High-speed video diagnostics</li>
+                <li><strong>Duration:</strong> 1-on-1 scheduled</li>
+                <li><strong>Instructor:</strong> Arthur Vance</li>
+              </ul>
+              <a href="contact.html?program=olympic" class="btn-premium btn-premium-primary w-100">Apply Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Compound Bow Training -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="premium-card">
+            <!-- Image 7 -->
+            <div class="card-img-container">
+              <img src="assets/images/equipment_showcase.png" alt="Compound Bow Training">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Compound Bow</span>
+              <h3 class="card-title-custom mt-2">Compound Bow Tuning</h3>
+              <p class="card-text-custom">Master the cam timing, pulley let-offs, mechanical release triggers, and scope target alignment.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Pro-shop laser alignment</li>
+                <li><strong>Duration:</strong> 8 weeks</li>
+                <li><strong>Instructor:</strong> Coach Sarah Lin</li>
+              </ul>
+              <a href="contact.html?program=compound" class="btn-premium btn-premium-secondary w-100">Enroll Compound</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Traditional Archery Classes -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="premium-card">
+            <!-- Image 8 -->
+            <div class="card-img-container">
+              <img src="assets/images/traditional_archery.png" alt="Traditional Archery">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Barebow / Traditional</span>
+              <h3 class="card-title-custom mt-2">Traditional Archery</h3>
+              <p class="card-text-custom">Instinctive shooting without sights or clicker systems. Develop deep hand-eye intuition.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Preservation of classical art</li>
+                <li><strong>Duration:</strong> 6 weeks</li>
+                <li><strong>Instructor:</strong> Coach Arthur Vance</li>
+              </ul>
+              <a href="contact.html?program=traditional" class="btn-premium btn-premium-secondary w-100">Enroll Traditional</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. One-on-One Coaching -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="premium-card">
+            <!-- Image 9 -->
+            <div class="card-img-container">
+              <img src="assets/images/coach_arthur.png" alt="One-on-One Coaching">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Personalized</span>
+              <h3 class="card-title-custom mt-2">One-on-One Coaching</h3>
+              <p class="card-text-custom">Dedicated personal attention. Posture analysis, arrow grouping correction, and customized practice plans.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Custom training diary portal</li>
+                <li><strong>Duration:</strong> Flexible hourly booking</li>
+                <li><strong>Instructor:</strong> Selected Coach</li>
+              </ul>
+              <a href="contact.html?program=one-on-one" class="btn-premium btn-premium-secondary w-100">Book Private Lane</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Team Training Sessions -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="premium-card">
+            <!-- Image 10 -->
+            <div class="card-img-container">
+              <img src="assets/images/coach_leo.png" alt="Team Training">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Club League</span>
+              <h3 class="card-title-custom mt-2">Team Training Sessions</h3>
+              <p class="card-text-custom">Synchronized shooting drills, team strategy, tournament coordination, and mutual support groups.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> League matches representation</li>
+                <li><strong>Duration:</strong> Twice weekly</li>
+                <li><strong>Instructor:</strong> Coach Sarah Lin</li>
+              </ul>
+              <a href="contact.html?program=team" class="btn-premium btn-premium-secondary w-100">Join Team</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. Corporate Team Building Events -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up">
+          <div class="premium-card">
+            <!-- Image 11 -->
+            <div class="card-img-container">
+              <img src="assets/images/trophy_ceremony.png" alt="Corporate Team Building">
+            </div>
+            <div class="card-body-custom">
+              <span class="card-tag">Corporate Group</span>
+              <h3 class="card-title-custom mt-2">Corporate Events</h3>
+              <p class="card-text-custom">Improve collaboration and communication through a fun, competitive, and completely safe group archery setup.</p>
+              <ul class="text-muted small mb-4">
+                <li><strong>Benefit:</strong> Catered lounge & score award</li>
+                <li><strong>Duration:</strong> Half/Full-day packages</li>
+                <li><strong>Instructor:</strong> Full Coaching Staff</li>
+              </ul>
+              <a href="contact.html?program=corporate" class="btn-premium btn-premium-secondary w-100">Book Event</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTOR HIGHLIGHTS -->
+  <section class="section-padding bg-secondary" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <p class="section-subtitle">Championship Faculty</p>
+      <h1 class="section-title">Coaching Credentials</h1>
+      
+      <div class="row g-4 mt-5">
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="glass-card d-flex gap-4 align-items-center flex-sm-row flex-column text-sm-start text-center">
+            <!-- Image 12 -->
+            <img src="assets/images/coach_arthur.png" style="width: 140px; height: 140px; border-radius: 20px; object-fit: cover;" alt="Arthur Vance Profile">
+            <div>
+              <span class="text-warning text-uppercase fw-bold small">Arthur Vance</span>
+              <h3 class="h4 text-white mt-1">Olympic Recurve Master</h3>
+              <p class="text-muted small mb-0"> Arthur leads our high-performance program. With 20+ years of training Olympic athletes, he ensures biomechanical precision down to the micro-millimeter.</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-6" data-aos="fade-left">
+          <div class="glass-card d-flex gap-4 align-items-center flex-sm-row flex-column text-sm-start text-center">
+            <!-- Image 13 -->
+            <img src="assets/images/coach_sarah.png" style="width: 140px; height: 140px; border-radius: 20px; object-fit: cover;" alt="Sarah Lin Profile">
+            <div>
+              <span class="text-warning text-uppercase fw-bold small">Sarah Lin</span>
+              <h3 class="h4 text-white mt-1">Compound Bow Specialist</h3>
+              <p class="text-muted small mb-0">Sarah leads our Compound Bow training and pro-shop equipment customizations, ensuring stabilizers and pulley parameters align with each shooter.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section-padding text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(212,175,55,0.05) 0%, rgba(0,0,0,0.95) 100%);">
+    <div class="container position-relative z-3">
+      <h2 class="display-4 fw-black text-white mb-3 text-uppercase">Unlock Your Accuracy Potential</h2>
+      <p class="lead text-muted mx-auto mb-5" style="max-width: 600px;">Join the elite training center today. Select a membership tier or enroll in our next upcoming beginner class workshop.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="contact.html?inquiry=membership" class="btn-premium btn-premium-primary">Join Now</a>
+        <a href="membership.html" class="btn-premium btn-premium-secondary">View Memberships</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-logo" href="index.html">
+            <i data-lucide="target" style="color: var(--gold-primary);"></i>
+            <span>ARCHERY</span> CLUB
+          </a>
+          <p class="footer-desc mt-3">The ultimate luxury sports training grounds. Delivering championship recurve, compound, and Olympic bow instruction metrics since 2012.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg class="lucide lucide-facebook" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg class="lucide lucide-instagram" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg class="lucide lucide-twitter" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Youtube"><svg class="lucide lucide-youtube" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg></a>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="membership.html">Plans</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-links-title">Resources</h4>
+          <ul class="footer-links-list">
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials-faq.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links-list text-muted">
+            <li class="d-flex gap-2"><i data-lucide="map-pin" class="text-warning flex-shrink-0"></i> 100 Olympic Way, Target Valley, CO 80122</li>
+            <li class="d-flex gap-2"><i data-lucide="phone" class="text-warning flex-shrink-0"></i> +1 (800) 555-ARCH</li>
+            <li class="d-flex gap-2"><i data-lucide="mail" class="text-warning flex-shrink-0"></i> elite@archerytraining.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copy mb-0">&copy; 2026 Archery Club & Training Center. All rights reserved.</p>
+        <p class="footer-copy mb-0">Designed to Olympic standards.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

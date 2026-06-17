@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonials & FAQ | Archery Club & Training Center</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Read reviews from our state champion recurve and compound archers, watch success video clips, and browse answers to membership range rules FAQs.">
+  
+  <!-- CSS Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="css/style.css" rel="stylesheet">
+  
+  <style>
+    /* Custom style for video review cards */
+    .video-review-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      overflow: hidden;
+      position: relative;
+    }
+    .video-thumbnail {
+      position: relative;
+      aspect-ratio: 16/9;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .video-play-btn {
+      width: 65px;
+      height: 65px;
+      background: var(--gold-gradient);
+      color: #000000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(212,175,55,0.4);
+      transition: var(--transition-bounce);
+    }
+    .video-thumbnail:hover .video-play-btn {
+      transform: scale(1.1);
+      box-shadow: 0 8px 30px rgba(212,175,55,0.6);
+    }
+    .video-play-btn svg {
+      width: 24px;
+      height: 24px;
+      margin-left: 4px;
+      fill: #000000;
+    }
+  </style>
+</head>
+<body class="dark-theme">
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <a class="navbar-brand" href="index.html">
+          <i data-lucide="target" style="color: var(--gold-primary); width: 28px; height: 28px;"></i>
+          <span>ARCHERY</span> CLUB
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="membership.html">Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonials-faq.html">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          
+          <div class="nav-controls">
+            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i data-lucide="moon"></i>
+            </button>
+            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
+              <i data-lucide="arrow-left-right"></i>
+            </button>
+            <a href="membership.html" class="btn-toggle" title="View Memberships" aria-label="View Memberships">
+              <i data-lucide="credit-card"></i>
+            </a>
+          </div>
+          
+          <!-- Mobile CTAs -->
+          <div class="header-ctas-mobile w-100">
+            <a href="membership.html" class="btn-premium btn-premium-secondary w-100 py-3 mt-2">View Memberships</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- TESTIMONIALS FAQ HERO -->
+  <section class="hero-section" style="min-height: 60vh; padding-top: 140px;">
+    <img src="assets/images/outdoor_range.png" class="hero-bg-media" alt="Testimonials FAQ Header">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content text-center">
+      <div class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Athlete Voices</div>
+      <h1 class="display-3 fw-black text-white text-uppercase" style="letter-spacing: -0.02em;">Reviews & <span>FAQs</span></h1>
+      <p class="lead text-muted mx-auto" style="max-width: 700px;">Read verified reviews from our national level competitors, watch visual success interviews, and browse range policies.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="section-padding">
+    <div class="container">
+      <p class="section-subtitle">Real Achievements</p>
+      <h1 class="section-title">Success Stories & Video Reviews</h1>
+
+      <div class="row g-4 mt-5">
+        
+        <!-- Video Review 1 -->
+        <div class="col-lg-6" data-aos="fade-up">
+          <div class="video-review-card h-100">
+            <div class="video-thumbnail" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/images/olympic_training.png');">
+              <div class="video-play-btn" onclick="alert('Playing athlete video testimonial... (Simulation)')">
+                <i data-lucide="play"></i>
+              </div>
+            </div>
+            <div class="card-body-custom p-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h4 class="h5 font-heading text-white mb-0">Marcus Sterling Video Review</h4>
+                <span class="badge bg-warning text-dark text-uppercase fw-bold small" style="font-size:0.7rem;">State Recurve Gold</span>
+              </div>
+              <div class="testimonial-rating mb-3">
+                <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+              </div>
+              <p class="text-muted small mb-0">Marcus talks about how the dynamic laser posture diagnosis adjusted his stance balance and raised his recurve grouping scores within two evaluation weeks.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Review 2 -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="video-review-card h-100">
+            <div class="video-thumbnail" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('assets/images/video_placeholder.png');">
+              <div class="video-play-btn" onclick="alert('Playing athlete video testimonial... (Simulation)')">
+                <i data-lucide="play"></i>
+              </div>
+            </div>
+            <div class="card-body-custom p-4">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <h4 class="h5 font-heading text-white mb-0">Elena Rostova Success Story</h4>
+                <span class="badge bg-warning text-dark text-uppercase fw-bold small" style="font-size:0.7rem;">Compound Cup Trophy</span>
+              </div>
+              <div class="testimonial-rating mb-3">
+                <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+              </div>
+              <p class="text-muted small mb-0">Elena explains the compound bow cam stabilizer calibration perks she accessed at our pro-shop, pushing her performance metrics to a perfect 300/300 points score.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Written Testimonials Grid -->
+      <div class="row g-4 mt-5">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-slide-card">
+            <div class="testimonial-rating">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-text small">"Founding fundamentals are taught with extreme care. Arthur Vance's compound stance adjustment classes were exactly what I needed to cure target panic."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatar_user1.png" class="testimonial-avatar" alt="User">
+              <div>
+                <h4 class="testimonial-name h6">Sarah Jenkins</h4>
+                <p class="testimonial-role">Adult Workshop Graduate</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-slide-card">
+            <div class="testimonial-rating">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-text small">"Our teenager's posture and level of focus have improved significantly since joining Leo Martinez's Youth Recurve league. The coaching is encouraging yet structured."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatar_user2.png" class="testimonial-avatar" alt="User">
+              <div>
+                <h4 class="testimonial-name h6">Greg Miller</h4>
+                <p class="testimonial-role">Parent of Youth Member</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-slide-card">
+            <div class="testimonial-rating">
+              <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i>
+            </div>
+            <p class="testimonial-text small">"The 24/7 RFID range accessibility changed my training routine. I can shoot at 6:00 AM before heading to the office. Extremely clean facility!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatar_user1.png" class="testimonial-avatar" alt="User">
+              <div>
+                <h4 class="testimonial-name h6">James Vance</h4>
+                <p class="testimonial-role">Elite Competition Member</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="section-padding bg-secondary" style="background-color: var(--bg-secondary);">
+    <div class="container" style="max-width: 900px;">
+      <p class="section-subtitle">Common Inquiries</p>
+      <h1 class="section-title">Frequently Asked Questions</h1>
+      
+      <div class="accordion mt-5" id="completeFAQAccordion">
+        
+        <!-- 1. Membership Process -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH1">
+            <button class="accordion-button accordion-button-custom" type="button" data-bs-toggle="collapse" data-bs-target="#faqC1" aria-expanded="true" aria-controls="faqC1">
+              How does the membership registration process work?
+            </button>
+          </h2>
+          <div id="faqC1" class="accordion-collapse collapse show" aria-labelledby="faqH1" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              You can select your tier (Starter, Performance, or Elite) online and submit an inquiry. We then schedule a quick 15-minute range orientation where a safety master will show you RFID protocols, target distances, and safety zones.
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Beginner Requirements -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH2">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC2" aria-expanded="false" aria-controls="faqC2">
+              What are the beginner entry requirements?
+            </button>
+          </h2>
+          <div id="faqC2" class="accordion-collapse collapse" aria-labelledby="faqH2" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              No prior archery experience is needed to enroll in our Beginner Workshops! We accept participants from age 8 and up. We only ask that you wear closed-toe athletic shoes for safety inside target lanes.
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Equipment Availability -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH3">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC3" aria-expanded="false" aria-controls="faqC3">
+              Is archery equipment available for rental, or must I purchase my own?
+            </button>
+          </h2>
+          <div id="faqC3" class="accordion-collapse collapse" aria-labelledby="faqH3" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              We provide complete recurve bow equipment, arm protectors, finger tabs, and fiberglass arrows for all workshop students and Starter tier members at no extra cost. When you are ready to purchase a personal bow, our pro-shop offers discounts and tuning support.
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Competition Participation -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH4">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC4" aria-expanded="false" aria-controls="faqC4">
+              How can I participate in travel tournaments and leagues?
+            </button>
+          </h2>
+          <div id="faqC4" class="accordion-collapse collapse" aria-labelledby="faqH4" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              Our weekly club league matches are open to all active members. For national championship travels, Coach Arthur Vance selects archers from our Performance and Elite tiers based on consistent scoring metrics recorded by target sensors.
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Coaching Levels -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH5">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC5" aria-expanded="false" aria-controls="faqC5">
+              What coaching levels do you offer, and how do I schedule hours?
+            </button>
+          </h2>
+          <div id="faqC5" class="accordion-collapse collapse" aria-labelledby="faqH5" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              We provide three coaching tracks: basic group coaching during workshops, bi-weekly performance tracking metrics review, and weekly private 1-on-1 sessions with Olympic recurve coach Arthur Vance. Private hours are booked via the members portal.
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Schedule Flexibility -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH6">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC6" aria-expanded="false" aria-controls="faqC6">
+              How flexible are practice range lane schedules?
+            </button>
+          </h2>
+          <div id="faqC6" class="accordion-collapse collapse" aria-labelledby="faqH6" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              Very flexible. Performance members can reserve lanes online up to 7 days in advance. Elite Competition members receive 24/7 RFID keycard access, allowing them to practice during off-hours, holidays, or early mornings.
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Cancellation Policy -->
+        <div class="accordion-item accordion-item-custom">
+          <h2 class="accordion-header" id="faqH7">
+            <button class="accordion-button accordion-button-custom collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC7" aria-expanded="false" aria-controls="faqC7">
+              What is your cancellation and subscription freeze policy?
+            </button>
+          </h2>
+          <div id="faqC7" class="accordion-collapse collapse" aria-labelledby="faqH7" data-bs-parent="#completeFAQAccordion">
+            <div class="accordion-body accordion-body-custom">
+              We require a 5-day email notification before your monthly billing cycle to cancel or downgrade. Performance and Elite members can also freeze their billing for up to 60 days per year if traveling.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="section-padding text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(212,175,55,0.05) 0%, rgba(0,0,0,0.95) 100%);">
+    <div class="container position-relative z-3">
+      <h2 class="display-4 fw-black text-white mb-3 text-uppercase">Unlock Your Accuracy Potential</h2>
+      <p class="lead text-muted mx-auto mb-5" style="max-width: 600px;">Join the elite training center today. Select a membership tier or enroll in our next upcoming beginner class workshop.</p>
+      <div class="d-flex gap-3 justify-content-center flex-wrap">
+        <a href="contact.html?inquiry=membership" class="btn-premium btn-premium-primary">Join Now</a>
+        <a href="membership.html" class="btn-premium btn-premium-secondary">View Memberships</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-logo" href="index.html">
+            <i data-lucide="target" style="color: var(--gold-primary);"></i>
+            <span>ARCHERY</span> CLUB
+          </a>
+          <p class="footer-desc mt-3">The ultimate luxury sports training grounds. Delivering championship recurve, compound, and Olympic bow instruction metrics since 2012.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg class="lucide lucide-facebook" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg class="lucide lucide-instagram" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg class="lucide lucide-twitter" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Youtube"><svg class="lucide lucide-youtube" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg></a>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="membership.html">Plans</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-links-title">Resources</h4>
+          <ul class="footer-links-list">
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials-faq.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links-list text-muted">
+            <li class="d-flex gap-2"><i data-lucide="map-pin" class="text-warning flex-shrink-0"></i> 100 Olympic Way, Target Valley, CO 80122</li>
+            <li class="d-flex gap-2"><i data-lucide="phone" class="text-warning flex-shrink-0"></i> +1 (800) 555-ARCH</li>
+            <li class="d-flex gap-2"><i data-lucide="mail" class="text-warning flex-shrink-0"></i> elite@archerytraining.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copy mb-0">&copy; 2026 Archery Club & Training Center. All rights reserved.</p>
+        <p class="footer-copy mb-0">Designed to Olympic standards.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

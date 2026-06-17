@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Archery Club & Training Center</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <meta name="description" content="Browse our luxury masonry gallery showing our Olympic recurve training sessions, beginner workshops, local league competitions, youth clubs, and team awards.">
+  
+  <!-- CSS Stylesheets -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="css/style.css" rel="stylesheet">
+  
+  <style>
+    /* Unique page layout overrides for Masonry grid spacing */
+    .gallery-grid {
+      margin-top: 40px;
+    }
+    
+    /* Custom Lightbox Navigation Overrides */
+    .lightbox-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(0,0,0,0.5);
+      border: 1px solid var(--border-color);
+      color: #FFFFFF;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+      z-index: 2010;
+    }
+    .lightbox-nav-btn:hover {
+      background: var(--gold-gradient);
+      color: #000000;
+      border-color: transparent;
+    }
+    .lightbox-prev {
+      left: 20px;
+    }
+    .lightbox-next {
+      right: 20px;
+    }
+  </style>
+</head>
+<body class="dark-theme">
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark p-0">
+        <a class="navbar-brand" href="index.html">
+          <i data-lucide="target" style="color: var(--gold-primary); width: 28px; height: 28px;"></i>
+          <span>ARCHERY</span> CLUB
+        </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="programs.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link" href="membership.html">Plans</a></li>
+            <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="testimonials-faq.html">Testimonials</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          
+          <div class="nav-controls">
+            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i data-lucide="moon"></i>
+            </button>
+            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
+              <i data-lucide="arrow-left-right"></i>
+            </button>
+            <a href="membership.html" class="btn-toggle" title="View Memberships" aria-label="View Memberships">
+              <i data-lucide="credit-card"></i>
+            </a>
+          </div>
+          
+          <!-- Mobile CTAs -->
+          <div class="header-ctas-mobile w-100">
+            <a href="membership.html" class="btn-premium btn-premium-secondary w-100 py-3 mt-2">View Memberships</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- GALLERY HERO -->
+  <section class="hero-section" style="min-height: 50vh; padding-top: 140px;">
+    <img src="assets/images/indoor_range.png" class="hero-bg-media" alt="Gallery Header">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content text-center">
+      <div class="badge bg-warning text-dark mb-3 px-3 py-2 text-uppercase fw-bold">Academy Portfolios</div>
+      <h1 class="display-3 fw-black text-white text-uppercase" style="letter-spacing: -0.02em;">Aesthetic <span>Gallery</span></h1>
+      <p class="lead text-muted mx-auto" style="max-width: 600px;">A visual showcase of our state-of-the-art ranges, Olympic competition shoots, workshops, and championship awards.</p>
+    </div>
+  </section>
+
+  <!-- MASONRY GALLERY WITH FILTERS -->
+  <section class="section-padding">
+    <div class="container">
+      
+      <!-- Category Pills -->
+      <div class="gallery-filters" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All Photos</button>
+        <button class="filter-btn" data-filter="filter-training">Training Sessions</button>
+        <button class="filter-btn" data-filter="filter-workshops">Beginner Workshops</button>
+        <button class="filter-btn" data-filter="filter-competitions">Competitions</button>
+        <button class="filter-btn" data-filter="filter-youth">Youth Programs</button>
+        <button class="filter-btn" data-filter="filter-team">Team Events</button>
+        <button class="filter-btn" data-filter="filter-awards">Awards & Achievements</button>
+      </div>
+
+      <!-- Masonry Grid -->
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="100">
+        
+        <!-- Item 1 (Training, Tall) -->
+        <div class="gallery-item tall filter-training">
+          <img src="assets/images/indoor_range.png" alt="Indoor Range Practice">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Training Sessions</span>
+            <h3 class="gallery-title">50m Indoor Target Lane</h3>
+          </div>
+        </div>
+
+        <!-- Item 2 (Workshops, Regular) -->
+        <div class="gallery-item filter-workshops">
+          <img src="assets/images/beginner_workshop.png" alt="Recurve Workshop Stance">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Beginner Workshops</span>
+            <h3 class="gallery-title">Recurve Basics Class</h3>
+          </div>
+        </div>
+
+        <!-- Item 3 (Youth, Wide) -->
+        <div class="gallery-item wide filter-youth">
+          <img src="assets/images/youth_development.png" alt="Junior Archers Line">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Youth Programs</span>
+            <h3 class="gallery-title">Youth Recurve League</h3>
+          </div>
+        </div>
+
+        <!-- Item 4 (Competitions, Tall) -->
+        <div class="gallery-item tall filter-competitions">
+          <img src="assets/images/olympic_training.png" alt="Championship Focus">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Competitions</span>
+            <h3 class="gallery-title">National Target Round</h3>
+          </div>
+        </div>
+
+        <!-- Item 5 (Training, Regular) -->
+        <div class="gallery-item filter-training">
+          <img src="assets/images/equipment_showcase.png" alt="Compound Bow Showcase">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Training Sessions</span>
+            <h3 class="gallery-title">Compound Bow Micro-Tuning</h3>
+          </div>
+        </div>
+
+        <!-- Item 6 (Competitions, Wide) -->
+        <div class="gallery-item wide filter-competitions">
+          <img src="assets/images/outdoor_range.png" alt="Outdoor Sun Range">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Competitions</span>
+            <h3 class="gallery-title">Championship Field Sunset</h3>
+          </div>
+        </div>
+
+        <!-- Item 7 (Training, Tall) -->
+        <div class="gallery-item tall filter-training">
+          <img src="assets/images/intermediate_training.png" alt="Stance Training Biomechanics">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Training Sessions</span>
+            <h3 class="gallery-title">Biomechanical Video Suite</h3>
+          </div>
+        </div>
+
+        <!-- Item 8 (Workshops, Regular) -->
+        <div class="gallery-item filter-workshops">
+          <img src="assets/images/traditional_archery.png" alt="Close-up Targets">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Beginner Workshops</span>
+            <h3 class="gallery-title">Target Board Scoring</h3>
+          </div>
+        </div>
+
+        <!-- Item 9 (Team Events, Wide) -->
+        <div class="gallery-item wide filter-team">
+          <img src="assets/images/coach_leo.png" alt="Club Team Practice">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Team Events</span>
+            <h3 class="gallery-title">Division League Shootout</h3>
+          </div>
+        </div>
+
+        <!-- Item 10 (Awards, Regular) -->
+        <div class="gallery-item filter-awards">
+          <img src="assets/images/trophy_ceremony.png" alt="Trophy Ceremony">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Awards & Achievements</span>
+            <h3 class="gallery-title">National League Cup Gold</h3>
+          </div>
+        </div>
+
+        <!-- Item 11 (Workshops, Tall) -->
+        <div class="gallery-item tall filter-workshops">
+          <img src="assets/images/coach_arthur.png" alt="Stance Coaching Staging">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Beginner Workshops</span>
+            <h3 class="gallery-title">1-on-1 Safety Coaching</h3>
+          </div>
+        </div>
+
+        <!-- Item 12 (Competitions, Regular) -->
+        <div class="gallery-item filter-competitions">
+          <img src="assets/images/competition_targets.png" alt="Competition Shoot targets">
+          <div class="gallery-overlay">
+            <span class="gallery-category">Competitions</span>
+            <h3 class="gallery-title">Outdoor Division Standings</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CUSTOM LIGHTBOX POPUP -->
+  <div id="lightbox" class="lightbox">
+    <button class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+    <button class="lightbox-nav-btn lightbox-prev" aria-label="Previous Image"><i data-lucide="chevron-left"></i></button>
+    <button class="lightbox-nav-btn lightbox-next" aria-label="Next Image"><i data-lucide="chevron-right"></i></button>
+    <div class="lightbox-content">
+      <img src="" class="lightbox-img" alt="Enlarged Gallery Shoot">
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="premium-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <a class="footer-logo" href="index.html">
+            <i data-lucide="target" style="color: var(--gold-primary);"></i>
+            <span>ARCHERY</span> CLUB
+          </a>
+          <p class="footer-desc mt-3">The ultimate luxury sports training grounds. Delivering championship recurve, compound, and Olympic bow instruction metrics since 2012.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg class="lucide lucide-facebook" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg class="lucide lucide-instagram" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><svg class="lucide lucide-twitter" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Youtube"><svg class="lucide lucide-youtube" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17z"/><polygon points="10 15 15 12 10 9 10 15"/></svg></a>
+          </div>
+        </div>
+        
+        <div class="col-sm-6 col-lg-2">
+          <h4 class="footer-links-title">Quick Links</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="membership.html">Plans</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-sm-6 col-lg-3">
+          <h4 class="footer-links-title">Resources</h4>
+          <ul class="footer-links-list">
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="testimonials-faq.html">Testimonials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3">
+          <h4 class="footer-links-title">Contact</h4>
+          <ul class="footer-links-list text-muted">
+            <li class="d-flex gap-2"><i data-lucide="map-pin" class="text-warning flex-shrink-0"></i> 100 Olympic Way, Target Valley, CO 80122</li>
+            <li class="d-flex gap-2"><i data-lucide="phone" class="text-warning flex-shrink-0"></i> +1 (800) 555-ARCH</li>
+            <li class="d-flex gap-2"><i data-lucide="mail" class="text-warning flex-shrink-0"></i> elite@archerytraining.com</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copy mb-0">&copy; 2026 Archery Club & Training Center. All rights reserved.</p>
+        <p class="footer-copy mb-0">Designed to Olympic standards.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
