@@ -23,11 +23,22 @@
           <i data-lucide="target" style="color: var(--gold-primary); width: 28px; height: 28px;"></i>
           <span>ARCHERY</span> CLUB
         </a>
-        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
         
-        <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="d-flex align-items-center ms-auto order-lg-3">
+          <div class="nav-controls d-flex me-2">
+            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
+              <i data-lucide="moon"></i>
+            </button>
+            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
+              <i data-lucide="arrow-left-right"></i>
+            </button>
+          </div>
+          <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        
+        <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
           <ul class="navbar-nav mx-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
             <li class="nav-item"><a class="nav-link" href="home2.html">Home 2</a></li>
@@ -40,21 +51,15 @@
             <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           </ul>
           
-          <div class="nav-controls">
-            <button class="btn-toggle theme-toggle" title="Toggle Theme" aria-label="Toggle Theme">
-              <i data-lucide="moon"></i>
-            </button>
-            <button class="btn-toggle rtl-toggle" title="Toggle RTL" aria-label="Toggle RTL">
-              <i data-lucide="arrow-left-right"></i>
-            </button>
-            <a href="membership.html" class="btn-toggle" title="View Memberships" aria-label="View Memberships">
-              <i data-lucide="credit-card"></i>
-            </a>
-          </div>
           
+          
+          <div class="auth-buttons ms-3 d-none d-lg-flex gap-3 align-items-center">
+            <a href="login.html" class="nav-link px-0" style="font-weight: 700;">Sign In</a>
+          </div>
+
           <!-- Mobile CTAs -->
-          <div class="header-ctas-mobile w-100">
-            <a href="membership.html" class="btn-premium btn-premium-secondary w-100 py-3 mt-2">View Memberships</a>
+          <div class="header-ctas-mobile w-100 mt-3 d-lg-none">
+            <a href="login.html" class="btn-premium btn-premium-secondary w-100 py-2 mb-2" style="background: transparent; color: var(--text-primary); border-color: var(--border-color);">Sign In</a>
           </div>
         </div>
       </nav>
@@ -330,7 +335,7 @@
   <!-- CTA SECTION -->
   <section class="section-padding text-center position-relative overflow-hidden" style="background: linear-gradient(135deg, rgba(212,175,55,0.05) 0%, rgba(0,0,0,0.95) 100%);">
     <div class="container position-relative z-3">
-      <h2 class="display-4 fw-black text-white mb-3 text-uppercase">Unlock Your Accuracy Potential</h2>
+      <h2 class="display-4 fw-black mb-3 text-uppercase">Unlock Your Accuracy Potential</h2>
       <p class="lead text-muted mx-auto mb-5" style="max-width: 600px;">Join the elite training center today. Select a membership tier or enroll in our next upcoming beginner class workshop.</p>
       <div class="d-flex gap-3 justify-content-center flex-wrap">
         <a href="contact.html?inquiry=membership" class="btn-premium btn-premium-primary">Join Now</a>

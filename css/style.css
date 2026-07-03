@@ -18,8 +18,8 @@
 
 /* Theme: Dark Mode (Default) */
 body.dark-theme {
-  --bg-primary: #000000;
-  --bg-secondary: #000000; /* Strict pure black background */
+  --bg-primary: #080808; /* Dark grey */
+  --bg-secondary: #151515; /* Light grey (relative to dark theme) */
   --text-primary: #FFFFFF;
   --text-muted: #A0A0A0;
   --glass-bg: rgba(0, 0, 0, 0.7);
@@ -213,7 +213,7 @@ h1.section-title,
 .btn-premium-primary {
   background: var(--gold-gradient);
   color: #000000 !important;
-  border: none;
+  border: 2px solid transparent;
   box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
 }
 
@@ -281,6 +281,19 @@ header.sticky-header.scrolled {
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
 }
 
+.footer-logo {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
 .navbar-brand {
   font-family: var(--font-heading);
   font-weight: 800;
@@ -290,6 +303,7 @@ header.sticky-header.scrolled {
   display: flex;
   align-items: center;
   gap: 8px;
+  white-space: nowrap;
 }
 
 .navbar-brand i,
@@ -2191,8 +2205,97 @@ body.dark-theme .accordion-button::after {
   min-height: 5.8rem;
   display: flex;
   align-items: flex-start;
+  justify-content: center;
+  text-align: center;
 }
 
+/* ---------------------------------------------------- */
+/* LIGHT MODE ENHANCEMENTS */
+/* ---------------------------------------------------- */
 
+/* 1. Logo Contrast in Light Mode */
+body.light-theme .navbar-brand span {
+  background: none;
+  -webkit-text-fill-color: initial;
+  color: var(--text-primary);
+}
+body.light-theme .navbar-brand i,
+body.light-theme .navbar-brand svg {
+  color: var(--gold-dark) !important;
+}
 
+/* 2. Improve Text Contrast in Light Mode */
+body.light-theme {
+  --text-muted: #333333;
+}
+body.light-theme .text-muted,
+body.light-theme .card-text-custom,
+body.light-theme .glass-card-desc,
+body.light-theme .testimonial-text,
+body.light-theme .lead,
+body.light-theme .accordion-body {
+  color: #333333 !important;
+}
+body.light-theme .nav-link,
+body.light-theme .navbar-brand {
+  color: #000000 !important;
+}
+body.light-theme .nav-link:hover,
+body.light-theme .nav-link.active {
+  color: var(--gold-dark) !important;
+}
+body.light-theme .accordion-button {
+  color: #000000 !important;
+}
 
+/* FAQ Accordion Styling fixes */
+.accordion-item.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border) !important;
+}
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+  color: var(--gold-primary) !important;
+  box-shadow: none !important;
+}
+.accordion-button:focus {
+  box-shadow: none !important;
+}
+body.light-theme .accordion-button:not(.collapsed) {
+  color: var(--gold-dark) !important;
+}
+
+/* Maintain light text on dark background sections during light mode */
+body.light-theme .hero-section .text-muted,
+body.light-theme .hero-section .lead,
+body.light-theme .hero-section .hero-lead,
+body.light-theme .hero-section .glass-card-desc,
+body.light-theme section[style*="0,0,0,0.95"] .text-muted,
+body.light-theme section[style*="0,0,0,0.95"] .lead {
+  color: #E0E0E0 !important;
+}
+
+body.light-theme .hero-section h1,
+body.light-theme .hero-section .hero-title,
+body.light-theme .hero-section .display-3,
+body.light-theme section[style*="0,0,0,0.95"] h2 {
+  color: #FFFFFF !important;
+}
+
+/* RTL Accordion Fixes */
+html[dir="rtl"] .accordion-button,
+html[dir="rtl"] .accordion-body {
+  direction: ltr !important;
+  text-align: right !important;
+}
+
+html[dir="rtl"] .accordion-button {
+  flex-direction: row-reverse;
+}
+
+html[dir="rtl"] .accordion-button::after {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
