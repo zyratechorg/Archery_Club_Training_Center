@@ -54,12 +54,14 @@
                       </div>
           
           <div class="auth-buttons ms-3 d-none d-lg-flex gap-3 align-items-center">
-            <a href="login.html" class="nav-link px-0" style="font-weight: 700;">Sign In</a>
+            <a href="login.html" class="nav-link px-0" title="Sign In" style="color: var(--text-primary);"><i data-lucide="log-in"></i></a>
+            <a href="signup.html" class="nav-link px-0" title="Sign Up" style="color: var(--gold-primary);"><i data-lucide="user-plus"></i></a>
           </div>
 
           <!-- Mobile CTAs -->
-          <div class="header-ctas-mobile w-100 mt-3 d-lg-none">
-            <a href="login.html" class="btn-premium btn-premium-secondary w-100 py-2 mb-2" style="background: transparent; color: var(--text-primary); border-color: var(--border-color);">Sign In</a>
+          <div class="header-ctas-mobile w-100 mt-3 d-lg-none d-flex gap-2">
+            <a href="login.html" class="btn-premium btn-premium-secondary flex-fill py-2 mb-2 d-flex align-items-center justify-content-center gap-2" style="background: transparent; color: var(--text-primary); border-color: var(--border-color);"><i data-lucide="log-in" style="width: 18px; height: 18px;"></i> Sign In</a>
+            <a href="signup.html" class="btn-premium btn-premium-primary flex-fill py-2 mb-2 d-flex align-items-center justify-content-center gap-2"><i data-lucide="user-plus" style="width: 18px; height: 18px;"></i> Sign Up</a>
           </div>
         </div>
       </nav>
@@ -82,7 +84,7 @@
             <a href="contact.html?inquiry=signup" class="btn-premium btn-premium-primary">Join Now</a>
             <a href="membership.html" class="btn-premium btn-premium-secondary">View Memberships</a>
           </div>
-          <div class="hero-glass-cards mt-5 d-flex flex-wrap justify-content-center gap-4">
+          <div class="hero-glass-cards mt-2 d-flex flex-wrap justify-content-center gap-4">
             <div class="glass-card text-center" data-aos="fade-up" data-aos-delay="100">
               <i data-lucide="users" class="text-warning mx-auto mb-2 d-block" style="width: 32px; height: 32px;"></i>
               <div class="glass-card-val" id="stat-coaches">12+</div>
@@ -558,7 +560,7 @@
                   </div>
                   <div class="wind-arrow-container" id="sim-wind-container" style="display: none;">
                     <span class="text-muted small text-uppercase">Wind Shift:</span>
-                    <span class="wind-arrow" id="sim-wind-arrow" title="Wind Direction">➔</span>
+                    <span class="wind-arrow" id="sim-wind-arrow" title="Wind Direction">âž”</span>
                     <strong class="text-warning small" id="sim-wind-speed">5 mph</strong>
                   </div>
                 </div>

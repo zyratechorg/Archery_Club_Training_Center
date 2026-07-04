@@ -390,12 +390,11 @@ header.sticky-header.scrolled {
 /* --- HERO SECTION --- */
 .hero-section {
   position: relative;
-  min-height: 100vh;
   display: flex;
   align-items: center;
   overflow: hidden;
-  padding-top: 120px;
-  padding-bottom: 100px;
+  padding-top: 150px;
+  padding-bottom: 0px;
 }
 
 .hero-bg-media {
@@ -448,7 +447,12 @@ header.sticky-header.scrolled {
 .hero-section,
 .hero-section .hero-title,
 .hero-section .hero-lead,
-.hero-section .lead {
+.hero-section .lead,
+.hero-video-section,
+.hero-video-section .hero-title,
+.hero-video-section .hero-lead,
+.hero-video-section .lead,
+.hero-video-section .text-muted {
   color: #FFFFFF !important;
 }
 
@@ -464,6 +468,24 @@ header.sticky-header.scrolled {
   background: rgba(0, 0, 0, 0.7) !important;
   border-color: rgba(214, 175, 55, 0.2) !important;
   color: #FFFFFF !important;
+  padding: 15px !important;
+  max-width: 200px;
+}
+
+.hero-section .glass-card .glass-card-val {
+  font-size: 1.8rem;
+}
+
+.hero-section .glass-card .glass-card-lbl {
+  font-size: 0.8rem;
+  min-height: auto;
+  margin-bottom: 5px;
+}
+
+.hero-section .glass-card i, .hero-section .glass-card svg {
+  width: 24px !important;
+  height: 24px !important;
+  margin-bottom: 8px !important;
 }
 
 .hero-section .glass-card-lbl {
@@ -479,7 +501,7 @@ header.sticky-header.scrolled {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
-  margin-top: 4rem;
+  margin-top: 1rem;
 }
 
 .glass-card {
@@ -540,7 +562,7 @@ header.sticky-header.scrolled {
 
 /* --- PARTNERS SECTION --- */
 .partners-section {
-  padding: 40px 0;
+  padding: 15px 0;
   border-bottom: 1px solid var(--border-color);
   background: var(--bg-secondary);
 }
@@ -1025,7 +1047,8 @@ body.light-theme footer.premium-footer .social-icon {
 /* --- HOME 2 ALTERNATIVE LAYOUT --- */
 .hero-video-section {
   position: relative;
-  height: 100vh;
+  padding-top: 150px;
+  padding-bottom: 30px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -2254,6 +2277,17 @@ body.light-theme .accordion-button {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--glass-border) !important;
+  display: block !important;
+  text-align: left !important;
+  padding: 0 !important;
+}
+.accordion-item.glass-card .accordion-button {
+  padding: 1.25rem 1.5rem !important;
+  text-align: left !important;
+}
+.accordion-item.glass-card .accordion-body {
+  text-align: left !important;
+  padding: 0 1.5rem 1.25rem 1.5rem !important;
 }
 .accordion-button:not(.collapsed) {
   background-color: transparent !important;
@@ -2272,6 +2306,9 @@ body.light-theme .hero-section .text-muted,
 body.light-theme .hero-section .lead,
 body.light-theme .hero-section .hero-lead,
 body.light-theme .hero-section .glass-card-desc,
+body.light-theme .hero-video-section .text-muted,
+body.light-theme .hero-video-section .lead,
+body.light-theme .hero-video-section .hero-lead,
 body.light-theme section[style*="0,0,0,0.95"] .text-muted,
 body.light-theme section[style*="0,0,0,0.95"] .lead {
   color: #E0E0E0 !important;
@@ -2298,4 +2335,23 @@ html[dir="rtl"] .accordion-button {
 html[dir="rtl"] .accordion-button::after {
   margin-left: 0 !important;
   margin-right: auto !important;
+}
+
+/* Reduce spacing between navbar menu items */
+@media (min-width: 992px) {
+  .navbar-nav .nav-link {
+    padding-left: 0.35rem !important;
+    padding-right: 0.35rem !important;
+  }
+}
+
+/* Core Rules: No Edge Touching */
+.container, .container-fluid {
+  padding-left: calc(1.25rem + env(safe-area-inset-left)) !important;
+  padding-right: calc(1.25rem + env(safe-area-inset-right)) !important;
+}
+
+/* Reduce gap between hero sections and content */
+.hero-video-section + .section-padding {
+  padding-top: 50px !important;
 }
