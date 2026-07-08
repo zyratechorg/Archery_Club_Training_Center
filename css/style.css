@@ -300,11 +300,23 @@ header.sticky-header.scrolled {
   font-size: 1.5rem;
   letter-spacing: -0.03em;
   color: var(--text-primary) !important;
-  display: flex;
+  display: inline-flex !important;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   white-space: nowrap;
 }
+
+.navbar-logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  transition: var(--transition-smooth);
+}
+
+.navbar-brand:hover .navbar-logo-img {
+  transform: scale(1.08);
+}
+
 
 .navbar-brand i,
 .navbar-brand svg {
@@ -394,7 +406,7 @@ header.sticky-header.scrolled {
   align-items: center;
   overflow: hidden;
   padding-top: 150px;
-  padding-bottom: 0px;
+  padding-bottom: 80px;
 }
 
 .hero-bg-media {
@@ -924,11 +936,23 @@ footer.premium-footer {
   font-size: 1.5rem;
   color: #FFFFFF !important;
   margin-bottom: 20px;
-  display: flex;
+  display: inline-flex !important;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   text-decoration: none;
 }
+
+.footer-logo-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  transition: var(--transition-smooth);
+}
+
+.footer-logo:hover .footer-logo-img {
+  transform: scale(1.08);
+}
+
 
 .footer-logo:hover {
   text-decoration: none;
@@ -1198,7 +1222,7 @@ body.light-theme footer.premium-footer .social-icon {
 .timeline-horizontal::before {
   content: '';
   position: absolute;
-  top: 30px;
+  top: 59px;
   left: 0;
   right: 0;
   height: 2px;
@@ -1231,6 +1255,9 @@ body.light-theme footer.premium-footer .social-icon {
   font-size: 1.6rem;
   font-weight: 800;
   color: var(--gold-primary);
+  line-height: 30px;
+  height: 30px;
+  margin-bottom: 0;
 }
 
 /* --- MEMBERSHIP PLANS PAGE --- */
@@ -1687,7 +1714,6 @@ html[dir="rtl"] .swiper-button-prev {
   
 }
 
-/* Collapsed Navbar dropdown styling for Mobile & Tablet */
 @media (max-width: 991px) {
   .navbar-collapse {
     background: var(--bg-primary) !important;
@@ -1696,8 +1722,14 @@ html[dir="rtl"] .swiper-button-prev {
     border: 1px solid var(--border-color) !important;
     margin-top: 15px !important;
   }
-  .navbar-collapse .header-ctas-mobile {
-    display: none !important;
+  
+  .navbar-collapse .nav-controls {
+    display: flex !important;
+    justify-content: center !important;
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+    gap: 15px !important;
+    flex-wrap: wrap !important;
   }
 }
 
@@ -2355,3 +2387,55 @@ html[dir="rtl"] .accordion-button::after {
 .hero-video-section + .section-padding {
   padding-top: 50px !important;
 }
+
+/* Mobile & Tablet Hero Responsiveness Fix (max-width: 991px) */
+@media (max-width: 991px) {
+  .hero-section {
+    padding-top: 110px !important;
+    padding-bottom: 60px !important; /* Leaves spacing before next section on all mobile/tablet views */
+  }
+  
+  .hero-title {
+    font-size: clamp(2.2rem, 5vw, 3.2rem) !important;
+    margin-bottom: 1.2rem !important;
+    line-height: 1.3 !important;
+    display: block !important;
+  }
+  
+  .hero-lead {
+    font-size: clamp(1rem, 2.5vw, 1.2rem) !important;
+    margin-top: 0px !important;
+    margin-bottom: 1.6rem !important;
+    padding: 0 15px !important;
+    line-height: 1.5 !important;
+    display: block !important;
+  }
+}
+
+/* Narrow Mobile viewports (max-width: 575px) */
+@media (max-width: 575px) {
+  .hero-section {
+    padding-top: 90px !important;
+    padding-bottom: 50px !important;
+  }
+  
+  .hero-title {
+    font-size: 2.1rem !important;
+  }
+  
+  .hero-ctas-wrapper {
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    gap: 12px !important;
+    margin-top: 0.5rem !important;
+  }
+  
+  .hero-ctas-wrapper .btn-premium {
+    width: 100% !important;
+    max-width: 280px !important;
+    padding: 12px 20px !important;
+    font-size: 0.9rem !important;
+  }
+}
+
